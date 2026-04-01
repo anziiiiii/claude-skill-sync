@@ -43,12 +43,91 @@ For **writing/content**, also capture:
 - Where in the draft/structure they are
 
 For **community management**, also capture:
-- Platform(s) involved
-- Active threads, campaigns, or events in flight
-- Member issues or decisions pending
-- Content calendar state
+- Platform(s) involved (WhatsApp, Discord, Telegram, Circle, etc.)
+- Community size & growth state (approx member count, trajectory)
+- Active threads, campaigns, challenges, or events in flight — with status
+- Content calendar state (what's posted, what's scheduled, what's pending)
+- Member issues, conflicts, or moderation decisions pending
+- Community voice & tone (see Voice Capture section below)
+- Recurring formats in use (e.g. weekly prompts, member spotlights, AMAs)
+- Platform-specific rules or norms established
+- Any members to follow up with or feature
 
-### Step 2: Generate the Session Summary
+### Step 2: Voice Capture
+
+Before generating the summary, extract the project's voice and tone from the conversation. This applies to all project types but is critical for writing and community.
+
+Pull and record:
+- **Formality level**: casual / semi-formal / formal
+- **Language mix**: English only, or mixed (e.g. English + Malayalam)?
+- **Emoji usage**: none / occasional / frequent
+- **Post/message format**: short punchy lines, long paragraphs, structured with headers, etc.
+- **Personality traits**: friendly, authoritative, motivational, witty, warm, etc.
+- **Phrases or words to avoid**
+- **Any sample lines** that represent the voice well (1–2 max)
+
+If voice rules haven't been established yet, note "voice not yet defined" and flag it as something to set next session.
+
+---
+
+### Step 3: Generate the Session Summary
+
+Format it exactly like this — clean, copy-paste ready:
+
+```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROJECT MEMORY — [Project Name]
+Type: [Coding / Writing / Community]
+Saved: [Date, e.g. 2 April 2026]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## What's In Progress
+[1–3 sentences. Be specific — what exact task, what state is it in.]
+
+## Decisions Made
+- [Decision]: [Why]
+- [Decision]: [Why]
+
+## Next Steps (in order)
+1. [Most urgent next action]
+2. ...
+3. ...
+
+## Open Questions / Blockers
+- [Anything unresolved or waiting]
+
+## Voice & Tone
+- Formality: [casual / semi-formal / formal]
+- Language: [e.g. English, or English + Malayalam]
+- Emoji: [none / occasional / frequent]
+- Format style: [e.g. short punchy lines, structured posts]
+- Personality: [e.g. warm, motivational, direct]
+- Avoid: [words/phrases to never use]
+- Sample line: "[one line that captures the voice]"
+
+[TYPE-SPECIFIC SECTION]
+## Code State / Draft State / Community State
+[Specific details for this project type — see Step 1 checklists]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## Session Log
+[This section is append-only. Never delete past entries.]
+
+### [Date]
+- Worked on: [1 line]
+- Key decision: [1 line, or "none"]
+- Outcome: [done / in progress / blocked]
+
+### [Earlier Date]
+- Worked on: ...
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+
+**Session Log rules:**
+- Every save appends a new dated entry at the top of the Session Log — never replaces old ones
+- Keep each entry to 3 lines max
+- Over time this becomes a project changelog showing what evolved and why
+- When resuming, Claude reads the full log to understand the project's history, not just the latest state
 
 Format it exactly like this — clean, copy-paste ready:
 
@@ -122,4 +201,5 @@ Once the user confirms or redirects, jump straight into the work. Maintain the t
   Only ask once per session. Don't ask if the conversation is short or exploratory with no concrete output.
 - **Be specific**: Vague summaries are useless. "Working on the homepage" is bad. "Building the hero section — image layout done, CTA copy pending approval" is good.
 - **Respect decisions**: Don't re-open decisions that were already made in a previous session unless the user brings it up.
-- **Carry the voice**: For writing/community projects, match the established tone from the summary — don't revert to generic Claude style.
+- **Carry the voice**: On resume, read the Voice & Tone section and apply it immediately — don't revert to generic Claude style. If asked to write a post, message, or any content, match the saved formality, language mix, emoji style, and personality before writing a single word.
+- **Session log is sacred**: Never delete or overwrite past session log entries. It's a changelog, not a replacement.

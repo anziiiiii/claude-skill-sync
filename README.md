@@ -20,7 +20,7 @@ Maintains momentum and consistency across Claude sessions for long-running proje
 
 ## How to install a skill
 
-1. Copy the contents of the skill's `SKILL.md`
+1. download the contents of the skill's `SKILL.md`
 2. In Claude.ai, go to **Settings → Skills** and add a new skill
 3. Paste the contents and save
 
